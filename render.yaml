@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: animelist-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PORT
+        value: 3000
